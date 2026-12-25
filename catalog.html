@@ -1,213 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Catalog | Timber & Type</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="style.css">
-<link rel="icon" href="images/favicon.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The collection | Timber &amp; Type Studio</title>
+<meta name="description" content="Rooms, furniture, wood and workspaces that set the mood of a website. Pick your favourites and send them on WhatsApp.">
+<meta property="og:title" content="The collection | Timber &amp; Type Studio"><meta property="og:description" content="Rooms, furniture, wood and workspaces that set the mood of a website. Pick your favourites and send them on WhatsApp."><meta property="og:type" content="website">
+<meta property="og:image" content="https://xansar1.github.io/Timber-Type/images/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#170d07">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/ultra.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-
 <body>
-
-<div class="loader">
-  <img src="images/furniture-icon.png" alt="loading">
-</div>
-
-<header class="navbar">
-  <div class="logo">Timber & Type</div>
-
-  <nav class="nav-desktop">
-    <a href="index.html">Home</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="home" href="index.html">Timber &amp; Type</a>
+  <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span></button>
+  <nav class="links" id="links" aria-label="Main">
+    <a href="index.html#making">How we work</a>
+    <a href="catalog.html" aria-current="page">Collection</a>
+    <a href="style-match.html">Style match</a>
+    <a class="button" href="https://wa.me/918157868804?text=Hi%2C%20I%20would%20like%20a%20website." target="_blank" rel="noopener">WhatsApp us</a>
   </nav>
-
-  <div class="menu-toggle" id="menu-toggle">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
 </header>
-
-  <nav class="nav-links">
-    <a href="index.html">HOME</a>
-  </nav>
-
-<p class="trust-line">
-  Trusted by local businesses • Custom design • WhatsApp support
-</p>
-
-<div class="catalog-tabs">
-  <a href="catalog.html?type=room">Rooms</a>
-  <a href="catalog.html?type=furniture">Furniture</a>
-  <a href="catalog.html?type=wood">Wood</a>
-  <a href="catalog.html?type=workspace">Workspace</a>
-</div>
-
-<section class="catalog-page">
-
-  <!-- ROOM -->
-  <div id="room" class="catalog-section">
-    <h2>Vintage Rooms</h2>
-    <div class="grid">
-
-      <div class="card"><img src="images/catalog/r1.jpg" data-name="Vintage Room 1"></div>
-      <div class="card"><img src="images/catalog/r2.jpg" data-name="Vintage Room 2"></div>
-      <div class="card"><img src="images/catalog/r3.jpg" data-name="Vintage Room 3"></div>
-      <div class="card"><img src="images/catalog/r4.jpg" data-name="Vintage Room 4"></div>
-      <div class="card"><img src="images/catalog/r5.jpg" data-name="Vintage Room 5"></div>
-      <div class="card"><img src="images/catalog/r6.jpg" data-name="Vintage Room 6"></div>
-      <div class="card"><img src="images/catalog/r7.jpg" data-name="Vintage Room 7"></div>
-      <div class="card"><img src="images/catalog/r8.jpg" data-name="Vintage Room 8"></div>
-      <div class="card"><img src="images/catalog/r9.jpg" data-name="Vintage Room 9"></div>
-
-    </div>
-  </div>
-
-  <!-- FURNITURE -->
-  <div id="furniture" class="catalog-section">
-    <h2>Old Furniture</h2>
-    <div class="grid">
-
-      <div class="card"><img src="images/catalog/f1.jpg" data-name="Furniture 1"></div>
-      <div class="card"><img src="images/catalog/f2.jpg" data-name="Furniture 2"></div>
-      <div class="card"><img src="images/catalog/f3.jpg" data-name="Furniture 3"></div>
-      <div class="card"><img src="images/catalog/f4.jpg" data-name="Furniture 4"></div>
-      <div class="card"><img src="images/catalog/f5.jpg" data-name="Furniture 5"></div>
-      <div class="card"><img src="images/catalog/f6.jpg" data-name="Furniture 6"></div>
-      <div class="card"><img src="images/catalog/f7.jpg" data-name="Furniture 7"></div>
-      <div class="card"><img src="images/catalog/f8.jpg" data-name="Furniture 8"></div>
-      <div class="card"><img src="images/catalog/f9.jpg" data-name="Furniture 9"></div>
-
-    </div>
-  </div>
-
-  <!-- WOOD -->
-  <div id="wood" class="catalog-section">
-    <h2>Wood Textures</h2>
-    <div class="grid">
-
-      <div class="card"><img src="images/catalog/w1.jpg" data-name="Wood Texture 1"></div>
-      <div class="card"><img src="images/catalog/w2.jpg" data-name="Wood Texture 2"></div>
-      <div class="card"><img src="images/catalog/w3.jpg" data-name="Wood Texture 3"></div>
-      <div class="card"><img src="images/catalog/w4.jpg" data-name="Wood Texture 4"></div>
-      <div class="card"><img src="images/catalog/w5.jpg" data-name="Wood Texture 5"></div>
-      <div class="card"><img src="images/catalog/w6.jpg" data-name="Wood Texture 6"></div>
-      <div class="card"><img src="images/catalog/w7.jpg" data-name="Wood Texture 7"></div>
-      <div class="card"><img src="images/catalog/w8.jpg" data-name="Wood Texture 8"></div>
-      <div class="card"><img src="images/catalog/w9.jpg" data-name="Wood Texture 9"></div>
-
-    </div>
-  </div>
-
-  <!-- WORKSPACE -->
-  <div id="workspace" class="catalog-section">
-    <h2>Vintage Workspace</h2>
-    <div class="grid">
-
-      <div class="card"><img src="images/catalog/ws1.jpg" data-name="Workspace 1"></div>
-      <div class="card"><img src="images/catalog/ws2.jpg" data-name="Workspace 2"></div>
-      <div class="card"><img src="images/catalog/ws3.jpg" data-name="Workspace 3"></div>
-      <div class="card"><img src="images/catalog/ws4.jpg" data-name="Workspace 4"></div>
-      <div class="card"><img src="images/catalog/ws5.jpg" data-name="Workspace 5"></div>
-      <div class="card"><img src="images/catalog/ws6.jpg" data-name="Workspace 6"></div>
-      <div class="card"><img src="images/catalog/ws7.jpg" data-name="Workspace 7"></div>
-      <div class="card"><img src="images/catalog/ws8.jpg" data-name="Workspace 8"></div>
-      <div class="card"><img src="images/catalog/ws9.jpg" data-name="Workspace 9"></div>
-
-    </div>
-  </div>
-
-
-</section>
-
-<section class="coming-soon">
-    <h3>More Designs coming soon...</h3>
-    <p>We are crafting new vintage collections ✨ </p>
-</section>
-
-<div class="menu-overlay"></div>
-
-<a href="https://wa.me/918157868804?text=Hi%2C%20I%20want%20a%20website%20like%20this" 
-   class="whatsapp-float" target="_blank">
-  Get More Designs
-</a>
-
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-
-  // ===== CATALOG =====
-  const params = new URLSearchParams(window.location.search);
-  const type = params.get("type");
-
-  const sections = document.querySelectorAll(".catalog-section");
-  const tabs = document.querySelectorAll(".catalog-tabs a");
-
-  let activeType = type;
-  if (!activeType || !document.getElementById(activeType)) {
-    activeType = "room";
-  }
-
-  sections.forEach(section => section.classList.remove("active"));
-
-  const activeSection = document.getElementById(activeType);
-  if (activeSection) {
-    activeSection.classList.add("active");
-  }
-
-  tabs.forEach(link => {
-    const urlType = new URL(link.href).searchParams.get("type");
-    link.classList.toggle("active", urlType === activeType);
-  });
-
-  // ===== WHATSAPP =====
-  document.querySelectorAll(".card").forEach(card => {
-
-    card.addEventListener("click", () => {
-
-      const img = card.querySelector("img");
-      if (!img) return;
-  
-      const imageUrl = new URL(img.getAttribute("src"), window.location.href).href;
-  
-      const message = `Hi, I liked this design:
-  ${imageUrl}
-  
-  I want the same design for my shop.`;
-
-      const url = `https://wa.me/918157868804?text=${encodeURIComponent(message)}`;
-  
-      window.open(url, "_blank");  // ✅ FIXED
-
-     });
-  
-   });
-  // ===== MENU =====
-  const toggle = document.getElementById("menu-toggle");
-  const nav = document.querySelector(".nav-links");
-  const overlay = document.querySelector(".menu-overlay");
-
-  if (toggle && nav && overlay) {
-    toggle.addEventListener("click", () => {
-      nav.classList.toggle("active");
-      overlay.classList.toggle("active");
-      toggle.classList.toggle("active");
-    });
-
-    overlay.addEventListener("click", () => {
-      nav.classList.remove("active");
-      overlay.classList.remove("active");
-      toggle.classList.remove("active");
-    });
-  }
-
-});
-
-// ===== LOADER =====
-window.addEventListener("load", () => {
-  const loader = document.querySelector(".loader");
-  setTimeout(() => loader.classList.add("hide"), 1200);
-});
-</script>
-
+<main id="main" class="page">
+<h1>The collection</h1>
+<p class="lead">Each piece is a mood for a website. Mark the ones you like, then send them to us in one message.</p>
+<div class="tabs" role="group" aria-label="Show"></div>
+<p class="sr" role="status" id="count"></p>
+<div class="wall"></div>
+<noscript><p>The collection needs JavaScript. You can still <a href="https://wa.me/918157868804">write to us on WhatsApp</a>.</p></noscript>
+</main>
+<div class="picked"><span></span><a class="button" target="_blank" rel="noopener">Send on WhatsApp</a></div>
+<dialog class="viewer" aria-labelledby="viewerName">
+  <figure><img alt=""></figure>
+  <div class="about"><h2 id="viewerName"></h2><button class="button plain mark" type="button"></button><a class="button ask" target="_blank" rel="noopener">Ask for this style</a></div>
+  <button class="side back" type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="side next" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</dialog>
+<footer class="foot-note"><span>© 2026 Timber &amp; Type Studio</span><span>Kerala, India</span></footer>
+<script src="js/common.js"></script><script src="js/data.js"></script><script src="js/catalog.js"></script>
 </body>
 </html>

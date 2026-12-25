@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Style match | Timber &amp; Type Studio</title>
+<meta name="description" content="Choose a photo of your shop or room and see which pieces of the collection share its colours. The photo stays on your device.">
+<meta property="og:title" content="Style match | Timber &amp; Type Studio"><meta property="og:description" content="Choose a photo of your shop or room and see which pieces of the collection share its colours. The photo stays on your device."><meta property="og:type" content="website">
+<meta property="og:image" content="https://xansar1.github.io/Timber-Type/images/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#170d07">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/ultra.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="home" href="index.html">Timber &amp; Type</a>
+  <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span></button>
+  <nav class="links" id="links" aria-label="Main">
+    <a href="index.html#making">How we work</a>
+    <a href="catalog.html">Collection</a>
+    <a href="style-match.html" aria-current="page">Style match</a>
+    <a class="button" href="https://wa.me/918157868804?text=Hi%2C%20I%20would%20like%20a%20website." target="_blank" rel="noopener">WhatsApp us</a>
+  </nav>
+</header>
+<main id="main" class="page">
+<h1>Style match</h1>
+<p class="lead">Choose a photo of your shop or room. We read its main colours and show the closest pieces. The photo stays on your device.</p>
+<div class="match">
+  <div>
+    <label class="drop"><b>Choose a photo</b>or drop one here<input class="sr" type="file" accept="image/*"></label>
+    <div class="try"><span>No photo at hand? Try one of these.</span>
+      <button type="button" data-src="images/after.webp"><img src="images/after.webp" alt="Teal bedroom"></button>
+      <button type="button" data-src="images/before.webp"><img src="images/before.webp" alt="Empty cream room"></button></div>
+    <p class="bad" role="alert" hidden></p>
+    <div class="scan" hidden><img alt="Your photo"></div>
+  </div>
+  <div class="result" hidden aria-live="polite">
+    <h2>Your colours</h2><div class="colors"></div>
+    <h2>Closest in the collection</h2><div class="near"></div>
+    <a class="button" target="_blank" rel="noopener">Send this match on WhatsApp</a>
+  </div>
+</div>
+</main>
+<footer class="foot-note"><span>© 2026 Timber &amp; Type Studio</span><span>Kerala, India</span></footer>
+<script src="js/common.js"></script><script src="js/data.js"></script><script src="js/colors.js"></script><script src="js/match.js"></script>
+</body>
+</html>

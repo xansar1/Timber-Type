@@ -1,0 +1,5 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Read the colours of the collection</title><p>Copy this into js/data.js after changing pictures.</p><pre></pre>
+<script src="../js/data.js"></script><script src="../js/colors.js"></script><script>
+Promise.all(ITEMS.map(async i => { const m = new Image(); m.src = `../images/catalog/${i.id}.webp`; await m.decode(); return { ...i, size: [m.naturalWidth, m.naturalHeight], colors: Colors.read(m, { skipWhite: i.type === 'furniture' }) }; }))
+  .then(all => { document.querySelector('pre').textContent = all.map(i => `  ${JSON.stringify(i)},`).join('\n'); document.title = 'Done'; });
+</script>
