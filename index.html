@@ -1,304 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Timber & Type Studio</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <link rel="stylesheet" href="style.css">
-
-  <link rel="icon" href="images/favicon.png">
-
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timber &amp; Type Studio | Websites made like good furniture</title>
+<meta name="description" content="A small studio that designs and builds websites with the warmth of old wood and the finish of good furniture.">
+<meta property="og:title" content="Timber &amp; Type Studio | Websites made like good furniture"><meta property="og:description" content="A small studio that designs and builds websites with the warmth of old wood and the finish of good furniture."><meta property="og:type" content="website">
+<meta property="og:image" content="https://xansar1.github.io/Timber-Type/images/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#170d07">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/ultra.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body id="top">
-
-<header class="navbar">
-  <div class="logo">Timber & Type</div>
-
-  <nav class="nav-desktop">
-    <a href="#home">Home</a>
-    <a href="#craft">Craft</a>
-    <a href="#material">Material</a>
-    <a href="#contact">Contact</a> 
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar over">
+  <a class="home" href="index.html">Timber &amp; Type</a>
+  <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span></button>
+  <nav class="links" id="links" aria-label="Main">
+    <a href="index.html#making">How we work</a>
+    <a href="catalog.html">Collection</a>
+    <a href="style-match.html">Style match</a>
+    <a class="button" href="https://wa.me/918157868804?text=Hi%2C%20I%20would%20like%20a%20website." target="_blank" rel="noopener">WhatsApp us</a>
   </nav>
-
-  <div class="menu-toggle" id="menu-toggle">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
 </header>
-
-<!-- 🔥 MOBILE MENU OUTSIDE -->
-<nav class="nav-links" id="mobile-menu">
-  <a href="#home">Home</a>
-  <a href="#craft">Craft</a>
-  <a href="#material">Material</a>
-  <a href="#contact">Contact</a> 
-</nav>
-
-<!-- HERO -->
-<section class="hero" id="home">
-  <div class="content">
-    <h1>Timber & Type Studio</h1>
-    <p>Crafted like fine furniture — built for the digital world</p>
-    <a href="catalog.html" class="btn">Enter the Studio</a>
-    <a href="#collection" class="btn secondary-btn">
-      View Collection
-    </a>
+<main id="main">
+<section class="plank hero" id="top">
+  <h1 aria-label="Timber &amp; Type Studio"><span class="carved">Timber</span><span class="carved">&amp; Type</span></h1>
+  <div class="foot">
+    <p>We design and build websites the way good furniture is made: measured first, joined with care, finished by hand.</p>
+    <div class="go"><a class="button" href="catalog.html">See the collection</a><a class="button plain" href="#making">How we work</a></div>
   </div>
 </section>
 
-<section class="section fade-up">
-    <div class="text">
-      <h2>The Philosophy</h2>
-      <p>
-      We believe digital experiences should feel crafted — not generated.<br>
-      Like fine furniture, every detail matters — proportion, balance, and texture.<br>
-      Our approach blends timeless aesthetics with modern functionality, creating websites that feel intentional and enduring.
-      </p>
+<section class="planing" id="belief">
+  <div class="hold">
+    <div class="say">
+      <h2>Take away everything rough. What stays should last.</h2>
+      <p>A website should feel made, not generated. We look after proportion, balance and texture, and we leave out what your customers do not need.</p>
     </div>
-</section>
-
-<!-- CRAFT SECTION -->
-<section id="craft" class="section fade-up">
-  <div class="text">
-    <h2>The Craft</h2>
-    <p>
-    Every project begins with a thoughtful process — understanding the story behind the brand.<br> 
-    We shape layouts, typography, and interactions with care, just like a craftsman shapes wood.<br>
-    Nothing is rushed. Every detail is refined until it feels right.
-    </p>
-  </div>
-  <div class="image">
-    <img src="images/craft.jpg" alt="Vintage furniture craftsmanship">
+    <div class="rough" aria-hidden="true"></div><div class="curl" aria-hidden="true"></div>
   </div>
 </section>
 
-<div class="divider"></div>
-
-<!-- MATERIAL SECTION -->
-<section id="material" class="section reverse fade-up">
-  <div class="text">
-    <h2>The Material</h2>
-    <p>
-    Strong foundations define lasting work. Clean code, structured layouts, and responsive design ensure your website performs seamlessly.<br>
-    We use modern tools, but with a timeless mindset — building for both today and the future.
-    </p>
-  </div>
-  <div class="image">
-    <img src="images/wood.jpg" alt="Wood material texture">
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<section class="roadmap fade-up">
-  <h2>The Journey</h2>
-  <p class="roadmap-sub">From raw idea to a finished digital experience</p>
-
-  <div class="roadmap-steps">
-
-    <div class="step">
-      <span>01</span>
-      <h3>Wood</h3>
-
-      <img src="images/roadmap/wood1.jpg" alt="wood">
-      
-      <p>Every project starts with a raw idea — simple, unshaped.</p>
-    </div>
-
-    <div class="step">
-      <span>02</span>
-      <h3>Craft</h3>
-
-      <img src="images/roadmap/craft1.jpg" alt="craft process">
-      
-      <p>We shape structure, layout, and design with precision.</p>
-    </div>
-
-    <div class="step">
-      <span>03</span>
-      <h3>Furniture</h3>
-
-      <img src="images/roadmap/furniture1.jpg" alt="furniture made">
-      
-      <p>A complete website that represents your business.</p>
-    </div>
-
-    <div class="step">
-      <span>04</span>
-      <h3>Customers</h3>
-
-      <img src="images/roadmap/customers.jpg" alt="customers">
-      
-      <p>Your visitors turn into real inquiries and leads.</p>
-    </div>
-
-  </div>
-</section>
-
-<div class="divider"></div>
-  
-<!-- DELIVERY -->
-<section id="delivery" class="section fade-up">
-  <div class="text">
-    <h2>The Finish</h2>
-    <p>
-    The final touch is where everything comes together.<br>
-    From smooth interactions to polished visuals, every element is refined for a premium feel.<br> 
-    What you receive is not just a website — but a complete, ready-to-use experience.
-    </p>
-  </div>
-  <div class="image">
-    <img src="images/delivery.jpg" alt="Vintage packaging delivery">
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- CATALOG -->
-<section id="collection" class="catalog fade-up">
-  <h2>The Collection</h2>
-  <p class="catalog-sub">A glimpse into crafted digital pieces</p>
-
-  <div class="catalog-grid">
-
-    <a href="catalog.html?type=room" class="item">
-      <img src="images/c1.jpg" alt="">
-      <div class="catalog-overlay">
-        <span class="title">Vintage Layout</span>
-        <span class="view">View More</span>
+<section class="making" id="making" aria-labelledby="makingTitle">
+  <h2 class="sr" id="makingTitle">How we work</h2>
+  <div class="hold">
+    <ol class="steps">
+      <li class="now"><h3>1. Timber</h3><p>You bring the raw idea: what you sell, who buys it and what they ask you first. We sort it into parts.</p></li>
+      <li><h3>2. Joinery</h3><p>We fit the parts together: menu, story, pictures, products. You see the structure before any polish goes on.</p></li>
+      <li><h3>3. Finish</h3><p>Type, colour, photographs and movement go on last. We check every page on a phone and on a computer.</p></li>
+      <li><h3>4. Open for business</h3><p>Your site goes live, and customers can write to you on WhatsApp straight from the page.</p></li>
+    </ol>
+    <div class="stage" role="img" aria-label="Six rough boards join into the layout of a furniture shop website, are finished with text and pictures, and then a customer writes in on a phone.">
+      <div class="site" aria-hidden="true">
+        <div class="part p-nav"><div class="board"><div class="planed"></div></div><div class="done"><b>Old Teak House</b><span>Shop</span><span>Restoring</span><span>Visit</span></div></div>
+        <div class="part p-text"><div class="board"><div class="planed"></div></div><div class="done"><strong>Furniture with a past.</strong><span>See what is in store</span></div></div>
+        <div class="part p-photo"><div class="board"><div class="planed"></div></div><div class="done"><img src="images/catalog/r8.webp" alt="" loading="lazy"></div></div>
+        <div class="part p-a"><div class="board"><div class="planed"></div></div><div class="done"><img src="images/catalog/f3.webp" alt="" loading="lazy">Tapestry armchair</div></div>
+        <div class="part p-b"><div class="board"><div class="planed"></div></div><div class="done"><img src="images/catalog/f6.webp" alt="" loading="lazy">Painted glass lamp</div></div>
+        <div class="part p-c"><div class="board"><div class="planed"></div></div><div class="done"><img src="images/catalog/f1.webp" alt="" loading="lazy">Claw-foot chest</div></div>
+        <div class="sheen"></div>
+        <div class="phone"><div><p>Hi, is the tapestry armchair still there?</p><p class="us">It is. Shall we keep it for you?</p><p>Yes please!</p></div></div>
       </div>
-    </a>
-   <!-- eeee -->
-    <a href="catalog.html?type=furniture" class="item">
-      <img src="images/c2.jpg" alt="">
-      <div class="catalog-overlay">
-        <span class="title">Classic UI</span>
-        <span class="view">View More</span>
-      </div>
-    </a>
-
-    <a href="catalog.html?type=wood" class="item">
-      <img src="images/c3.jpg" alt="">
-      <div class="catalog-overlay">
-        <span class="title">Elegant Store</span>
-        <span class="view">View More</span>
-      </div>
-    </a>
-
-    <a href="catalog.html?type=workspace" class="item">
-      <img src="images/c4.jpg" alt="">
-      <div class="catalog-overlay">
-        <span class="title">Minimal Brand</span>
-        <span class="view">View More</span>
-      </div>
-    </a>
-
+    </div>
   </div>
 </section>
 
-<section class="ai-tool fade-up">
-  <span class="demo-badge">LIVE DEMO</span>
-  <h2>AI Style Match</h2>
-  <p>Upload your room and get AI-powered interior transformation ideas</p>
-  <a href="ai.html" class="btn">Try AI Tool</a>
-</section>
-
-<section class="ai-demo fade-up">
-  <h2>AI Room Transformation</h2>
-  <p>See how AI redesigns a normal room into a vintage luxury space</p>
-
-  <div class="demo-box">
-    <span class="demo-badge">DEMO</span>
-    <img src="images/before.jpg" class="before">
-    <img src="images/after.jpg" class="after">
+<section class="cabinet" id="collection">
+  <h2>Open the cabinet</h2>
+  <p>Rooms, furniture, wood and workspaces to set the mood of your site. Pick the ones you like and send them to us.</p>
+  <div class="shelf">
+    <a class="bay" href="catalog.html?type=room"><span class="inside"><img src="images/catalog/r4.webp" alt="" loading="lazy"><b>Rooms</b></span><span class="door"></span><span class="door right"></span></a>
+    <a class="bay" href="catalog.html?type=furniture"><span class="inside lit"><img src="images/catalog/f4.webp" alt="" loading="lazy"><b>Furniture</b></span><span class="door"></span><span class="door right"></span></a>
+    <a class="bay" href="catalog.html?type=wood"><span class="inside"><img src="images/catalog/w4.webp" alt="" loading="lazy"><b>Wood</b></span><span class="door"></span><span class="door right"></span></a>
+    <a class="bay" href="catalog.html?type=workspace"><span class="inside"><img src="images/catalog/ws7.webp" alt="" loading="lazy"><b>Workspaces</b></span><span class="door"></span><span class="door right"></span></a>
   </div>
-
-  <button onclick="toggleDemo()">View Transformation</button>
 </section>
 
-<!-- CTA -->
-<section id="contact" class="cta fade-up">
-  <h2>Bring Your Idea to Life</h2>
-  <p>
-  Let’s turn your idea into something meaningful.<br>
-  A website that doesn’t just exist — but stands out and feels crafted.
-  </p>
-  <a href="https://wa.me/918157868804" class="btn">Chat on WhatsApp</a>
+<section class="compare" id="match">
+  <div>
+    <h2>Find your style from a photo</h2>
+    <p>Show us your shop or your room. Style match reads its main colours and picks the closest pieces from the collection, so your website feels like the place your customers walk into.</p>
+    <a class="button" href="style-match.html">Match my photo</a>
+  </div>
+  <div class="rooms"><img src="images/before.webp" alt="An empty cream room with bare floor" loading="lazy"><img class="dressed" src="images/after.webp" alt="The same room with teal walls, a tufted bed, framed pictures and a chandelier" loading="lazy"><i></i><input type="range" min="0" max="100" value="50" step="1" aria-label="Slide between the empty room and the furnished room"></div>
 </section>
 
-<div class="divider"></div>
-
-<footer class="footer">
-  <p>© 2026 Timber & Type Studio</p>
-</footer>
-
-<div class="menu-overlay"></div>  
-  
-<script>
-const elements = document.querySelectorAll('.fade-up');
-
-window.addEventListener('scroll', () => {
-  elements.forEach((el, index) => {
-    const position = el.getBoundingClientRect().top;
-
-    if(position < window.innerHeight - 100 && !el.classList.contains('show')){
-      setTimeout(() => {
-        el.classList.add('show');
-      }, index * 150);
-    }
-  });
-});
-</script>
-
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-
-  const toggle = document.getElementById("menu-toggle");
-  const nav = document.querySelector(".nav-links");
-  const overlay = document.querySelector(".menu-overlay");
-
-  if (!toggle || !nav || !overlay) {
-    console.error("Menu elements missing");
-    return;
-  }
-
-  // 🔁 TOGGLE MENU
-  toggle.addEventListener("click", (e) => {
-    e.stopPropagation();
-
-    nav.classList.toggle("active");
-    overlay.classList.toggle("active");
-    toggle.classList.toggle("active");
-  });
-
-  // ❌ CLOSE ON OVERLAY CLICK
-  overlay.addEventListener("click", closeMenu);
-
-  // ❌ CLOSE ON LINK CLICK (THIS IS YOUR ISSUE 3 FIX)
-  nav.querySelectorAll("a").forEach(link => {
-    link.addEventListener("click", () => {
-        closeMenu();
-    });
-  });
-
-  function closeMenu() {
-    nav.classList.remove("active");
-    overlay.classList.remove("active");
-    toggle.classList.remove("active");
-  }
-
-  function toggleDemo() {
-    document.querySelector(".ai-demo .demo-box").classList.toggle("active");
-  }
-
-  window.toggleDemo = toggleDemo;
-
-});
-</script>
-
+<section class="plank contact" id="contact">
+  <h2 aria-label="Let’s build yours."><span class="carved">Let’s build</span><span class="carved">yours.</span></h2>
+  <p>Tell us what you make or sell. We reply on WhatsApp and start with a few questions.</p>
+  <div class="go"><a class="button" href="https://wa.me/918157868804?text=Hi%2C%20I%20would%20like%20a%20website." target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+</section>
+</main>
+<footer class="foot-note"><span>© 2026 Timber &amp; Type Studio</span><span>Kerala, India</span></footer>
+<script src="js/common.js"></script><script src="js/carve.js"></script><script src="js/home.js"></script>
 </body>
 </html>
